@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #F8F5FF;
+  color: #333;
+}
+
+header {
+  background: white;
+  padding: 20px 50px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #5B21B6;
+}
+
+.menu a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #F97316;
+}
+
+.hero {
+  height: 80vh;
+  background: 
+    linear-gradient(rgba(59,7,100,0.85), rgba(91,33,182,0.85)),
+    url("https://img.freepik.com/vetores-premium/pessoas-estudiosas-estudando-leitura-no-vetor-de-desenho-de-lapis-de-linha-preta-tribune-estudante-de-menino-trabalhando-com-laptop-jovem-assistindo-tablet-e-ler-o-livro-ilustracao-de-personagens-da-educacao-do-aluno_87720-4585.jpg") no-repeat center right;
+  background-size: contain;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0 80px;
+  color: white;
+}
+
+.hero-text {
+  max-width: 500px;
+  text-align: left;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.hero-text h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: #F97316;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #FB923C;
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #5B21B6;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #F97316;
+}
+
+.cursos {
+  padding: 80px 50px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.curso {
+  background: white;
+  padding: 30px;
+  width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(91,33,182,0.15);
+  text-align: center;
+  transition: 0.3s;
+  border-top: 5px solid #F97316;
+}
+
+.curso:hover {
+  transform: translateY(-10px);
+}
+
+footer {
+  background: #3B0764;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
